@@ -75,12 +75,12 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [let /hive decision approve clear a supersession park](https://github.com/hivecommons/hive/pull/22174) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 7 Dec 2026
 - [kueueviz: show implicit Cohorts](https://github.com/kubernetes-sigs/kueue/pull/17778) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 5 Dec 2026
 - [kueueviz: show the namespace of LocalQueues on the ClusterQueue page](https://github.com/kubernetes-sigs/kueue/pull/17780) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 17 Nov 2026
 - [kueueviz: keep Cohorts in a parent cycle in the tree view](https://github.com/kubernetes-sigs/kueue/pull/17779) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 16 Nov 2026
 - [kueueviz: show the real pod set count on workload pages](https://github.com/kubernetes-sigs/kueue/pull/17538) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 10 Nov 2026
 - [ci: enforce devDependency npm audit gate, drop continue-on-error](https://github.com/hivecommons/docs/pull/531) · [hivecommons/docs](https://github.com/hivecommons/docs) · merged 30 Oct 2026
-- [kueueviz: show optional taint and toleration fields without undefined](https://github.com/kubernetes-sigs/kueue/pull/18014) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 30 Oct 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
