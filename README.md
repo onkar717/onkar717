@@ -75,22 +75,22 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [fix: key the supersession sweep's approval lookup by owner/repo](https://github.com/hivecommons/hive/pull/22987) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [let /hive decision approve clear a supersession park](https://github.com/hivecommons/hive/pull/22174) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 7 Dec 2026
 - [kueueviz: show implicit Cohorts](https://github.com/kubernetes-sigs/kueue/pull/17778) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 5 Dec 2026
 - [kueueviz: show the namespace of LocalQueues on the ClusterQueue page](https://github.com/kubernetes-sigs/kueue/pull/17780) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 17 Nov 2026
 - [kueueviz: keep Cohorts in a parent cycle in the tree view](https://github.com/kubernetes-sigs/kueue/pull/17779) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 16 Nov 2026
 - [kueueviz: show the real pod set count on workload pages](https://github.com/kubernetes-sigs/kueue/pull/17538) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 10 Nov 2026
-- [ci: enforce devDependency npm audit gate, drop continue-on-error](https://github.com/hivecommons/docs/pull/531) · [hivecommons/docs](https://github.com/hivecommons/docs) · merged 30 Oct 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
 
 <!-- REVIEW:START -->
-- [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
-- [Improve test coverage for Catalina valves](https://github.com/apache/tomcat/pull/980) · [apache/tomcat](https://github.com/apache/tomcat) · opened 5 Apr 2026
-- [Improve test coverage for JsonErrorReportValve, JsonAccessLogValve and HealthCheckValve](https://github.com/apache/tomcat/pull/981) · [apache/tomcat](https://github.com/apache/tomcat) · opened 6 Apr 2026
-- [fix(tls): find the keystore Tomcat actually uses](https://github.com/web-servers/jws-diag/pull/70) · [web-servers/jws-diag](https://github.com/web-servers/jws-diag) · opened 24 Sep 2026
-- [FIX: backport duplicate y-tick position fix from waterfall() to waterfall\_legacy()](https://github.com/shap/shap/pull/4967) · [shap/shap](https://github.com/shap/shap) · opened 4 May 2026
+- [fix: don't adopt a fork PR in place when only the base sync can fix it](https://github.com/hivecommons/hive/pull/22990) · [hivecommons/hive](https://github.com/hivecommons/hive) · opened 11 Dec 2026
+- [\[ENH\] Replace production assert statements with explicit exceptions](https://github.com/sktime/sktime/pull/10203) · [sktime/sktime](https://github.com/sktime/sktime) · opened 8 May 2026
+- [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · opened 11 Dec 2026
+- [\[DOC\] Fix docstring typos, broken examples, and parameter name mismatches](https://github.com/sktime/sktime/pull/10179) · [sktime/sktime](https://github.com/sktime/sktime) · opened 4 May 2026
+- [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
 <!-- REVIEW:END -->
 
 <details>
