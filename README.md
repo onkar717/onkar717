@@ -75,22 +75,22 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · merged 14 Dec 2026
 - [fix: don't adopt a fork PR in place when only the base sync can fix it](https://github.com/hivecommons/hive/pull/22990) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [fix: key the supersession sweep's approval lookup by owner/repo](https://github.com/hivecommons/hive/pull/22987) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [let /hive decision approve clear a supersession park](https://github.com/hivecommons/hive/pull/22174) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 7 Dec 2026
 - [kueueviz: show implicit Cohorts](https://github.com/kubernetes-sigs/kueue/pull/17778) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 5 Dec 2026
 - [kueueviz: show the namespace of LocalQueues on the ClusterQueue page](https://github.com/kubernetes-sigs/kueue/pull/17780) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 17 Nov 2026
-- [kueueviz: keep Cohorts in a parent cycle in the tree view](https://github.com/kubernetes-sigs/kueue/pull/17779) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 16 Nov 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
 
 <!-- REVIEW:START -->
+- [gadgets/trace\_oomkill: Explain PAGES and refresh example output](https://github.com/inspektor-gadget/inspektor-gadget/pull/6054) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 10 Dec 2026
 - [\[ENH\] Replace production assert statements with explicit exceptions](https://github.com/sktime/sktime/pull/10203) · [sktime/sktime](https://github.com/sktime/sktime) · opened 8 May 2026
-- [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · opened 11 Dec 2026
 - [\[DOC\] Fix docstring typos, broken examples, and parameter name mismatches](https://github.com/sktime/sktime/pull/10179) · [sktime/sktime](https://github.com/sktime/sktime) · opened 4 May 2026
 - [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
-- [gadgets/trace\_oomkill: Explain PAGES and refresh example output](https://github.com/inspektor-gadget/inspektor-gadget/pull/6054) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 10 Dec 2026
+- [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
 <!-- REVIEW:END -->
 
 <details>
