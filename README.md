@@ -75,12 +75,12 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [github: log stage-sweep close deferred by stale snapshot at DEBUG](https://github.com/hivecommons/hive/pull/24063) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 15 Dec 2026
 - [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · merged 14 Dec 2026
 - [fix: don't adopt a fork PR in place when only the base sync can fix it](https://github.com/hivecommons/hive/pull/22990) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [fix: key the supersession sweep's approval lookup by owner/repo](https://github.com/hivecommons/hive/pull/22987) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [let /hive decision approve clear a supersession park](https://github.com/hivecommons/hive/pull/22174) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 7 Dec 2026
 - [kueueviz: show implicit Cohorts](https://github.com/kubernetes-sigs/kueue/pull/17778) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 5 Dec 2026
-- [kueueviz: show the namespace of LocalQueues on the ClusterQueue page](https://github.com/kubernetes-sigs/kueue/pull/17780) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · merged 17 Nov 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
