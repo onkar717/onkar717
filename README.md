@@ -75,22 +75,22 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [docs: contributor MCP registry/discovery entry and joining guide](https://github.com/hivecommons/hive/pull/25362) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 19 Dec 2026
 - [gadgets/trace\_oomkill: Explain PAGES and refresh example output](https://github.com/inspektor-gadget/inspektor-gadget/pull/6054) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · merged 17 Dec 2026
 - [github: log stage-sweep close deferred by stale snapshot at DEBUG](https://github.com/hivecommons/hive/pull/24063) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 15 Dec 2026
 - [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · merged 14 Dec 2026
 - [fix: don't adopt a fork PR in place when only the base sync can fix it](https://github.com/hivecommons/hive/pull/22990) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
 - [fix: key the supersession sweep's approval lookup by owner/repo](https://github.com/hivecommons/hive/pull/22987) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 11 Dec 2026
-- [let /hive decision approve clear a supersession park](https://github.com/hivecommons/hive/pull/22174) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 7 Dec 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
 
 <!-- REVIEW:START -->
+- [Diagnose: ignore run-level estimate placeholder in duplicate-lane detection](https://github.com/hivecommons/buzzsaw/pull/140) · [hivecommons/buzzsaw](https://github.com/hivecommons/buzzsaw) · opened 19 Dec 2026
+- [size: model hosted job-count cap and self-hosted overflow](https://github.com/hivecommons/buzzsaw/pull/142) · [hivecommons/buzzsaw](https://github.com/hivecommons/buzzsaw) · opened 19 Dec 2026
 - [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
 - [\[ENH\] Replace production assert statements with explicit exceptions](https://github.com/sktime/sktime/pull/10203) · [sktime/sktime](https://github.com/sktime/sktime) · opened 8 May 2026
 - [\[DOC\] Fix docstring typos, broken examples, and parameter name mismatches](https://github.com/sktime/sktime/pull/10179) · [sktime/sktime](https://github.com/sktime/sktime) · opened 4 May 2026
-- [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
-- [Improve test coverage for Catalina valves](https://github.com/apache/tomcat/pull/980) · [apache/tomcat](https://github.com/apache/tomcat) · opened 5 Apr 2026
 <!-- REVIEW:END -->
 
 <details>
