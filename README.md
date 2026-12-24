@@ -87,10 +87,10 @@ The counts below are live. Click any number to see the pull requests behind it.
 
 <!-- REVIEW:START -->
 - [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
+- [gadgets: Fix trace\_fsslower data source name and profile\_blockio description](https://github.com/inspektor-gadget/inspektor-gadget/pull/6115) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 23 Dec 2026
 - [\[ENH\] Replace production assert statements with explicit exceptions](https://github.com/sktime/sktime/pull/10203) · [sktime/sktime](https://github.com/sktime/sktime) · opened 8 May 2026
 - [\[DOC\] Fix docstring typos, broken examples, and parameter name mismatches](https://github.com/sktime/sktime/pull/10179) · [sktime/sktime](https://github.com/sktime/sktime) · opened 4 May 2026
 - [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
-- [Improve test coverage for Catalina valves](https://github.com/apache/tomcat/pull/980) · [apache/tomcat](https://github.com/apache/tomcat) · opened 5 Apr 2026
 <!-- REVIEW:END -->
 
 <details>
