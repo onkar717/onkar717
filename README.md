@@ -86,11 +86,11 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### 🔄 In review
 
 <!-- REVIEW:START -->
+- [gadgets/trace\_oomkill: Close code block in the guide](https://github.com/inspektor-gadget/inspektor-gadget/pull/6120) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 25 Dec 2026
 - [Add unit and integration tests for SSI module (catalina/ssi)](https://github.com/apache/tomcat/pull/986) · [apache/tomcat](https://github.com/apache/tomcat) · opened 12 Apr 2026
 - [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
 - [gadgets: Fix trace\_fsslower data source name and profile\_blockio description](https://github.com/inspektor-gadget/inspektor-gadget/pull/6115) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 23 Dec 2026
 - [\[ENH\] Replace production assert statements with explicit exceptions](https://github.com/sktime/sktime/pull/10203) · [sktime/sktime](https://github.com/sktime/sktime) · opened 8 May 2026
-- [\[DOC\] Fix docstring typos, broken examples, and parameter name mismatches](https://github.com/sktime/sktime/pull/10179) · [sktime/sktime](https://github.com/sktime/sktime) · opened 4 May 2026
 <!-- REVIEW:END -->
 
 <details>
