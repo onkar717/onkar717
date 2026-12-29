@@ -75,19 +75,19 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### ✅ Latest merged
 
 <!-- MERGED:START -->
+- [gadgets/trace\_oomkill: Close code block in the guide](https://github.com/inspektor-gadget/inspektor-gadget/pull/6120) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · merged 28 Dec 2026
 - [fix(config): cover the clanker lane claim TTL sub-floor branch](https://github.com/hivecommons/hive/pull/25379) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 19 Dec 2026
 - [size: model hosted job-count cap and self-hosted overflow](https://github.com/hivecommons/buzzsaw/pull/142) · [hivecommons/buzzsaw](https://github.com/hivecommons/buzzsaw) · merged 19 Dec 2026
 - [docs: contributor MCP registry/discovery entry and joining guide](https://github.com/hivecommons/hive/pull/25362) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 19 Dec 2026
 - [gadgets/trace\_oomkill: Explain PAGES and refresh example output](https://github.com/inspektor-gadget/inspektor-gadget/pull/6054) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · merged 17 Dec 2026
 - [github: log stage-sweep close deferred by stale snapshot at DEBUG](https://github.com/hivecommons/hive/pull/24063) · [hivecommons/hive](https://github.com/hivecommons/hive) · merged 15 Dec 2026
-- [docs: fix CIDR commands in the enforcement guide](https://github.com/cilium/tetragon/pull/6254) · [cilium/tetragon](https://github.com/cilium/tetragon) · merged 14 Dec 2026
 <!-- MERGED:END -->
 
 #### 🔄 In review
 
 <!-- REVIEW:START -->
+- [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
 - [Improve test coverage for JsonErrorReportValve, JsonAccessLogValve and HealthCheckValve](https://github.com/apache/tomcat/pull/981) · [apache/tomcat](https://github.com/apache/tomcat) · opened 6 Apr 2026
-- [gadgets/trace\_oomkill: Close code block in the guide](https://github.com/inspektor-gadget/inspektor-gadget/pull/6120) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 25 Dec 2026
 - [Add unit and integration tests for SSI module (catalina/ssi)](https://github.com/apache/tomcat/pull/986) · [apache/tomcat](https://github.com/apache/tomcat) · opened 12 Apr 2026
 - [\[MNT\] use uv instead of pip in weekly estimator workflows](https://github.com/sktime/sktime/pull/12188) · [sktime/sktime](https://github.com/sktime/sktime) · opened 10 Dec 2026
 - [gadgets: Fix trace\_fsslower data source name and profile\_blockio description](https://github.com/inspektor-gadget/inspektor-gadget/pull/6115) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 23 Dec 2026
