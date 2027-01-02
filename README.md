@@ -86,11 +86,11 @@ The counts below are live. Click any number to see the pull requests behind it.
 #### 🔄 In review
 
 <!-- REVIEW:START -->
+- [Update apache Kubernetes example to OBI v1.0.1](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4733) · [open-telemetry/opentelemetry-ebpf-instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) · opened 1 Jan 2027
 - [Update nginx Kubernetes example to OBI v1.0.1](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4732) · [open-telemetry/opentelemetry-ebpf-instrumentation](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation) · opened 1 Jan 2027
 - [gadgets/trace\_dns: Widen the rcode column to fit its values](https://github.com/inspektor-gadget/inspektor-gadget/pull/6145) · [inspektor-gadget/inspektor-gadget](https://github.com/inspektor-gadget/inspektor-gadget) · opened 1 Jan 2027
 - [kueueviz: clear websocket data when the URL changes](https://github.com/kubernetes-sigs/kueue/pull/17535) · [kubernetes-sigs/kueue](https://github.com/kubernetes-sigs/kueue) · opened 21 Oct 2026
 - [Improve test coverage for JsonErrorReportValve, JsonAccessLogValve and HealthCheckValve](https://github.com/apache/tomcat/pull/981) · [apache/tomcat](https://github.com/apache/tomcat) · opened 6 Apr 2026
-- [Add unit and integration tests for SSI module (catalina/ssi)](https://github.com/apache/tomcat/pull/986) · [apache/tomcat](https://github.com/apache/tomcat) · opened 12 Apr 2026
 <!-- REVIEW:END -->
 
 <details>
